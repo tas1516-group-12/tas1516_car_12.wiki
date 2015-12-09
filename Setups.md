@@ -1,4 +1,4 @@
-Welcome to the tas1516_car_12 wiki!
+Welcome to the tas1516_car_12 simulation car wiki!
 
 A) to run the basic simulation perform this commands in the terminal with the provided order: <br>
 $ roscore <br>
